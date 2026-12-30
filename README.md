@@ -36,7 +36,8 @@ Our MMA-UNet is implemented in ``unet/unetv2.py``.
 
 **1. Pretrained models**
 
-Pretrained models are available in [this link](https://pan.baidu.com/s/1tR5apUe0V_QKJdkmXxEA7w?pwd=QWER) 
+Pretrained models are available in [this link](https://pan.baidu.com/s/1tR5apUe0V_QKJdkmXxEA7w?pwd=QWER) and [this link](https://pan.baidu.com/s/1tR5apUe0V_QKJdkmXxEA7w?pwd=QWER](https://pan.baidu.com/s/1LT8ifgkRa92ibkMNR6CUsQ?pwd=3w54 )
+
 
 **2. Test datasets**
 
